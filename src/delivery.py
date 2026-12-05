@@ -10,7 +10,6 @@ from typing import Any
 from pyspark.ml import Pipeline
 from pyspark.ml.classification import (
     LogisticRegression,
-    PipelineModel,
     RandomForestClassifier,
 )
 from pyspark.ml.evaluation import (
@@ -18,6 +17,7 @@ from pyspark.ml.evaluation import (
     MulticlassClassificationEvaluator,
 )
 from pyspark.ml.feature import OneHotEncoder, StringIndexer, VectorAssembler
+from pyspark.ml.pipeline import PipelineModel
 from pyspark.sql import DataFrame
 from pyspark.sql import functions as F
 from scipy.stats import t as student_t
